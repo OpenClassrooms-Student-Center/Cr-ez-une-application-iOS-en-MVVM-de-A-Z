@@ -53,7 +53,7 @@ Exemple:
 Body Response:
 
 - `token`: `String`
-- `isAdmin`: `Bool`
+- ` `: `Bool`
 
 Exemple:
 
@@ -81,7 +81,7 @@ Exemple:
 ```
 {
     "email":"test@vitesse.com",
-    "password":"TOTO"
+    "password":"TOTO",
     "firstName": "Toto",
     "lastName": "Henry"
 }
