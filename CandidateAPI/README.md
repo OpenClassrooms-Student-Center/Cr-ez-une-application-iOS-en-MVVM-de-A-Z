@@ -225,7 +225,7 @@ Header:
 
 Status Response: `20O Ok` si la suppression s'est bien passée
 
-### `PUT /candidate/:candidateId/favorite`
+### `POST /candidate/:candidateId/favorite`
 
 Description: Permet de changer le status de favoris du candidat
 
